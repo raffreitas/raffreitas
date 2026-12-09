@@ -5,10 +5,10 @@
 <p data-importer="text" align="left">
   I'm Rafael, a Software Engineer from Brazil, passionate about
   building scalable, reliable, and maintainable software.<br><br>
-  - 🔭 I'm currently working as a .NET Software Engineer.<br>
+  - 🔭 I'm currently working as a Software Engineer.<br>
   - 📚 I'm currently exploring Software Architecture, Distributed
   Systems, and Cloud-Native technologies.<br>
-  - ⚡I n my free time, I enjoy building side projects, reading,
+  - ⚡In my free time, I enjoy building side projects, reading,
   running, and learning new things
 </p>
 
