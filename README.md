@@ -5,7 +5,7 @@
 <p data-importer="text" align="left">
   I'm Rafael, a Software Engineer from Brazil, passionate about
   building scalable, reliable, and maintainable software.<br><br>
-  - 🔭 I'm currently working as a Software Engineer.<br>
+  - 🔭 I'm currently working as a .NET Software Engineer.<br>
   - 📚 I'm currently exploring Software Architecture, Distributed
   Systems, and Cloud-Native technologies.<br>
   - ⚡In my free time, I enjoy building side projects, reading,
@@ -19,17 +19,21 @@
 ###
 
 <div data-importer="techs" align="left">
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo"  />
+  <img src="./assets/csharp.svg" height="40" alt="C#" />
   <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt="dot-net logo"  />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img src="https://skillicons.dev/icons?i=nestjs" height="40" alt="typescript logo"  />
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="typescript logo"  />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="typescript logo"  />
+  <img src="./assets/typescript.svg" height="40" alt="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=nestjs" height="40" alt="nestjs logo"  />
+  <img src="./assets/sqlserver.svg" height="40" alt="sqlserver logo" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgres logo"  />
+  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo"  />
+  <!-- <br> -->
   <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
   <img src="https://skillicons.dev/icons?i=kubernetes" height="40" alt="kubernetes logo"  />
+  <img src="https://skillicons.dev/icons?i=terraform" height="40" alt="terraform logo"  />
   <img src="https://skillicons.dev/icons?i=azure" height="40" alt="azure logo"  />
+  <img src="./assets/azure-devops.svg" height="40" alt="Azure DevOps" />
   <img src="https://skillicons.dev/icons?i=githubactions" height="40" alt="githubactions logo"  />
-  <img src="https://skillicons.dev/icons?i=terraform" height="40" alt="react logo"  />
+  <img src="./assets/codex.svg" height="40" alt="codex logo" />
 </div>
 
 ###
