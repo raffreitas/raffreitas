@@ -24,9 +24,7 @@
   <img src="./assets/typescript.svg" height="40" alt="TypeScript" />
   <img src="https://skillicons.dev/icons?i=nestjs" height="40" alt="nestjs logo"  />
   <img src="./assets/sqlserver.svg" height="40" alt="sqlserver logo" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgres logo"  />
   <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo"  />
-  <!-- <br> -->
   <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
   <img src="https://skillicons.dev/icons?i=kubernetes" height="40" alt="kubernetes logo"  />
   <img src="https://skillicons.dev/icons?i=terraform" height="40" alt="terraform logo"  />
